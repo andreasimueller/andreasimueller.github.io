@@ -120,6 +120,8 @@ h1, h2 { font-family: var(--serif); font-weight: 500; line-height: 1.1; text-wra
 .list p { margin: 3px 0 0; }
 .with a { color: inherit; text-decoration-color: #a9b2c0; }
 .venue, .press { color: var(--muted); }
+/* Journal names stand out in Publications and on R&R lines */
+.rr, #publications cite { color: var(--blue); font-family: var(--serif); font-size: 19px; font-weight: 600; line-height: 1.4; }
 .files { display: flex; flex-wrap: wrap; gap: 2px 20px; font-size: 16px; }
 .press { font-size: 16px; }
 .compact li { padding-bottom: 14px; margin-bottom: 14px; } /* discussions */
@@ -183,6 +185,7 @@ details p { max-width: 42em; padding: 4px 0 8px; }
   .list li { padding-bottom: 18px; margin-bottom: 18px; }
   .list h3 { font-size: 20px; margin-bottom: 4px; }
   .list p { font-size: 16px; line-height: 1.5; }
+  .rr, #publications cite { font-size: 18px; }
   .compact li { padding-bottom: 12px; margin-bottom: 12px; }
   .compact h3 { font-size: 17px; margin-bottom: 2px; }
   .compact p { font-size: 15px; }
